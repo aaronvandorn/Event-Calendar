@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T12:07:57-05:00",
+ "updated": "2026-11-30T08:42:22-05:00",
  "events": [
   {
    "id": "2026-10-04-flashback-two-centuries-of-baltimore-photography",
@@ -9447,6 +9447,263 @@
    ],
    "source": "EntradaLibre",
    "area": "lima-peru-2026-11"
+  },
+  {
+   "id": "2026-12-03-art-history-happy-hour-woven-monuments",
+   "title": "Art History Happy Hour: Daoure Diongue and Dr. Carlee Forbes",
+   "category": "talk",
+   "start": "2026-12-03T18:00",
+   "end": "2026-12-03T20:00",
+   "venue": "Baltimore Museum of Art",
+   "cost": "See site",
+   "free": null,
+   "url": "https://artbma.org/event/art-history-happy-hour-daoure-diongue-and-dr-carlee-forbes/",
+   "base": 62,
+   "description": "An evening conversation about the BMA's 'Woven Monuments: Tapestry and Identity in Senegal' exhibition between Senegalese American composer Daoure Diongue and a BMA curator, Dr. Carlee Forbes.",
+   "tags": [
+    "art",
+    "talk",
+    "textiles",
+    "exhibition"
+   ],
+   "source": "Baltimore Fishbowl",
+   "area": "baltimore"
+  },
+  {
+   "id": "2026-12-04-canticle-singers-of-baltimore",
+   "title": "The Canticle Singers of Baltimore: holiday concert",
+   "category": "music",
+   "start": "2026-12-04T19:30",
+   "venue": "St. David's Church",
+   "cost": "Free (suggested $15 donation)",
+   "free": true,
+   "url": "https://stdavidsbaltimore.org/music/event-tickets/",
+   "base": 40,
+   "description": "The Canticle Singers choir performs a festive holiday program mixing new and familiar choral music in the Roland Park church.",
+   "tags": [
+    "classical",
+    "music"
+   ],
+   "source": "Baltimore Fishbowl",
+   "area": "baltimore"
+  },
+  {
+   "id": "2026-12-05-fells-point-krampuslauf",
+   "title": "Fells Point Krampuslauf",
+   "category": "festival",
+   "start": "2026-12-05T18:00",
+   "end": "2026-12-05T22:00",
+   "venue": "The Square, Fells Point",
+   "map": false,
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.facebook.com/events/872132795196255/",
+   "base": 42,
+   "description": "An evening Krampus parade through Fells Point with live music, dance and magic performances, a visit from St. Nicholas, and games and prizes.",
+   "tags": [
+    "parade",
+    "community",
+    "folk"
+   ],
+   "source": "Baltimore Fishbowl",
+   "area": "baltimore"
+  },
+  {
+   "id": "2026-12-06-verona-quartet-steven-banks",
+   "title": "Verona Quartet with saxophonist Steven Banks",
+   "category": "music",
+   "start": "2026-12-06T17:30",
+   "venue": "Shriver Hall, Johns Hopkins",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.shriverconcerts.org/veronabanks",
+   "base": 48,
+   "description": "Shriver Hall Concert Series presents the Verona Quartet with saxophonist Steven Banks in his Baltimore debut, playing Mozart and Christopher Theofanidis.",
+   "tags": [
+    "classical",
+    "music"
+   ],
+   "source": "Baltimore Fishbowl",
+   "area": "baltimore"
+  },
+  {
+   "id": "2026-12-06-winter-lights-at-the-observatory",
+   "title": "Winter Lights at the Patterson Park Observatory",
+   "category": "community",
+   "start": "2026-12-06T16:00",
+   "venue": "Patterson Park",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.facebook.com/events/1151745550771300/",
+   "base": 55,
+   "description": "A neighborhood winter festival with live music, food, gift vendors and a toy drive, ending with the lighting of the 1890s Pagoda (Patterson Park Observatory) at 6 p.m.",
+   "summary": "Festival from 4 p.m.; observatory lighting at 6.",
+   "tags": [
+    "community",
+    "history",
+    "architecture",
+    "local"
+   ],
+   "source": "Baltimore Fishbowl",
+   "area": "baltimore"
+  },
+  {
+   "id": "2026-12-08-baltimore-you-have-no-idea-dan-rodricks",
+   "title": "Baltimore, You Have No Idea: a play by Dan Rodricks",
+   "category": "theater",
+   "start": "2026-12-08",
+   "allDay": true,
+   "until": "2026-12-13",
+   "venue": "Baltimore Museum of Art",
+   "cost": "See site",
+   "free": null,
+   "url": "https://youhavenoidea.org/",
+   "base": 58,
+   "description": "The final run of longtime Baltimore columnist Dan Rodricks's stage piece of true Baltimore stories and music, now with new stories.",
+   "summary": "Runs Dec 8–13; check the site for showtimes.",
+   "tags": [
+    "local",
+    "history",
+    "storytelling"
+   ],
+   "source": "Baltimore Fishbowl",
+   "area": "baltimore"
+  },
+  {
+   "id": "2026-12-09-lorelei-ensemble-zero-summer",
+   "title": "Lorelei Ensemble: Zero Summer",
+   "category": "music",
+   "start": "2026-12-09T19:30",
+   "venue": "St. David's Church",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.loreleiensemble.com/",
+   "base": 66,
+   "description": "The Boston women's vocal ensemble Lorelei sings a winter-solstice program running from ancient chant to newly commissioned works.",
+   "tags": [
+    "classical",
+    "experimental",
+    "music"
+   ],
+   "source": "Baltimore Fishbowl",
+   "area": "baltimore"
+  },
+  {
+   "id": "2026-12-09-a-ladew-christmas",
+   "title": "A Ladew Christmas",
+   "category": "community",
+   "start": "2026-12-09T15:00",
+   "end": "2026-12-09T19:00",
+   "until": "2026-12-12",
+   "venue": "Ladew Topiary Gardens, Monkton",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.ladewgardens.com/aladewchristmas",
+   "base": 52,
+   "description": "Ladew's historic Manor House decorated for the holidays, with a Christmas market, a fondue tent, live music and a holiday greens sale.",
+   "summary": "Daily Dec 9–12, 3–7 p.m. (member preview Dec 8).",
+   "tags": [
+    "gardening",
+    "old houses",
+    "history",
+    "market"
+   ],
+   "source": "Baltimore Fishbowl",
+   "area": "baltimore"
+  },
+  {
+   "id": "2026-12-11-music-under-the-dome-pink-floyd",
+   "title": "Music Under the Dome: Pink Floyd",
+   "category": "music",
+   "start": "2026-12-11T20:00",
+   "venue": "Maryland Science Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.mdsci.org/events/music-under-the-dome-pink-floyd/",
+   "base": 52,
+   "description": "A planetarium light show set to Pink Floyd, built around 'Wish You Were Here', in the Science Center's dome.",
+   "summary": "Shows at 8 and 9 p.m.",
+   "tags": [
+    "immersive",
+    "science",
+    "music"
+   ],
+   "source": "Baltimore Fishbowl",
+   "area": "baltimore"
+  },
+  {
+   "id": "2026-12-12-a-crankie-christmas",
+   "title": "A Crankie Christmas & Silent Auction",
+   "category": "theater",
+   "start": "2026-12-12T16:00",
+   "venue": "St. Luke's Church on the Avenue",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.facebook.com/events/2236568940606489/",
+   "base": 62,
+   "description": "Eight crankie performers — hand-cranked scrolling illustrated panoramas, an old folk storytelling form — with live music, followed by a silent auction at 6 p.m.",
+   "tags": [
+    "folk",
+    "art",
+    "storytelling",
+    "local"
+   ],
+   "source": "Baltimore Fishbowl",
+   "area": "baltimore"
+  },
+  {
+   "id": "2026-12-16-red-emmas-multimodal-figure-drawing",
+   "title": "Multimodal Figure Drawing",
+   "category": "community",
+   "start": "2026-12-16T18:00",
+   "venue": "Red Emma's",
+   "cost": "See site",
+   "free": null,
+   "url": "https://redemmas.org/events/multimodal-figure-drawing-december-2026",
+   "base": 45,
+   "description": "An accessible figure-drawing night at the worker-owned bookstore and coffeehouse.",
+   "tags": [
+    "art",
+    "making"
+   ],
+   "source": "Red Emma's",
+   "area": "baltimore"
+  },
+  {
+   "id": "2026-12-02-red-emmas-spread-the-jam",
+   "title": "Spread the Jam: December",
+   "category": "music",
+   "start": "2026-12-02T18:00",
+   "venue": "Red Emma's",
+   "cost": "See site",
+   "free": null,
+   "url": "https://redemmas.org/events/spread-the-jam-december-2026",
+   "base": 38,
+   "description": "A monthly jam session at Red Emma's open to musicians of every level.",
+   "tags": [
+    "music",
+    "community"
+   ],
+   "source": "Red Emma's",
+   "area": "baltimore"
+  },
+  {
+   "id": "2026-12-18-stories-big-enough-to-live-in",
+   "title": "Stories Big Enough To Live In",
+   "category": "theater",
+   "start": "2026-12-18T19:00",
+   "venue": "2640 Space",
+   "cost": "$15",
+   "free": false,
+   "url": "https://events.baltimoremagazine.com/event/stories-big-enough-to-live-in",
+   "base": 45,
+   "description": "A theatre evening at the 2640 Space church hall in Charles Village; the listing gives few further details.",
+   "tags": [
+    "storytelling",
+    "local"
+   ],
+   "source": "Baltimore Magazine",
+   "area": "baltimore"
   }
  ]
 }
